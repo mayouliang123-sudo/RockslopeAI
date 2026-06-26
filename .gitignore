@@ -1,0 +1,32 @@
+# Embedded Python distribution
+python/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large model files (>50MB)
+models/*.pth
+
+# Generated outputs
+*.pdf
+*.docx
+*.mp4
+*.webm
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+*.log
